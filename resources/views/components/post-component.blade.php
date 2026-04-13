@@ -12,4 +12,10 @@
         <h4>{{ $post->title }}</h4>
         <p>{{ $post->content }}</p>
     </div>
+    
+    <div class="d-flex justify-content-end gap-5">
+        @can('update', $post)
+            <a href="#" class="btn btn-primary">Edit Post</a>
+        @endcan
+    </div>
 </div>
