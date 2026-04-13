@@ -15,10 +15,10 @@
     
     <div class="d-flex justify-content-end gap-5">
         @can('update', $post)
-            <a href="#" class="btn btn-primary">Edit Post</a>
+            <a href="{{ route("post_update", ["id" => $post->id]) }}" class="btn btn-primary">Edit Post</a>
         @endcan
         @can('delete', $post)
-            <a href="#" class="btn btn-danger">Delete Post</a>
+            <a href="{{ route("post_delete", ["id" => $post->id]) }}" class="btn btn-danger">Delete Post</a>
         @endcan
     </div>
 </div>
