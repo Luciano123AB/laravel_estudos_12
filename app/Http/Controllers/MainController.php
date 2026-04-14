@@ -40,4 +40,13 @@ class MainController extends Controller
             echo "O usuário não pode eliminar o post!";
         }
     }
+
+    public function create() {
+        //Verify if the user is allower to create the post:
+        if (Auth::user()->can("create", Post::class)) {
+            echo "O usuário pode criar o post!";
+        } else {
+            echo "O usuário não pode criar o post!";
+        }
+    }
 }
