@@ -14,13 +14,6 @@ class AuthController extends Controller
 
         Auth::login($user);
 
-        echo "<pre>";
-
-        $user = Auth::user()->toArray();
-
-        print_r($user);        
-        die();
-
         return redirect()->route("home");
     }
 
